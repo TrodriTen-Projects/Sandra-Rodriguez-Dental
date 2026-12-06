@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import ScrollAnimator from "@/components/ScrollAnimator";
 import SectionTitle from "@/components/SectionTitle";
 import { BRAND, CONTACT, whatsAppUrl } from "@/content";
 
 export const metadata: Metadata = {
-  title: "Tarifas y precios de tratamientos dentales en Bogotá | Dra. Sandra Rodriguez",
+  title: "Precios de tratamientos dentales en Bogotá 2026 | Dra. Sandra Rodríguez",
   description:
-    "Precios de referencia de tratamientos dentales en Bogotá: limpieza, blanqueamiento, coronas, prótesis, resina, incrustaciones y más. Valoración desde $80.000 con la Dra. Sandra Liliana Rodríguez.",
+    "Lista de precios en Bogotá: limpieza desde $220.000, blanqueamiento desde $830.000, coronas desde $1.350.000 y más. Valoración desde $80.000 con la Dra. Sandra Rodríguez.",
   keywords:
     "tarifas dentales bogotá, precios odontología bogotá, cuánto cuesta corona dental, precio blanqueamiento dental, precio prótesis dental, precio limpieza dental bogotá, valoración odontológica",
   alternates: {
@@ -145,6 +146,15 @@ export default function TarifasPage() {
             Los valores mostrados son de referencia y pueden variar según la complejidad de cada
             caso. El presupuesto exacto se entrega tras la <strong>valoración</strong> ($80.000), donde
             la Dra. evalúa tu situación y define el plan de tratamiento.
+          </p>
+          <p className="hidden-initially mt-4 text-sm text-gray-500 leading-relaxed">
+            ¿Quieres entender mejor un precio? Lee nuestra guía:{" "}
+            <Link
+              href="/blog/cuanto-cuesta-limpieza-dental-bogota"
+              className="text-primary font-semibold underline"
+            >
+              ¿cuánto cuesta una limpieza dental en Bogotá?
+            </Link>
           </p>
         </section>
 

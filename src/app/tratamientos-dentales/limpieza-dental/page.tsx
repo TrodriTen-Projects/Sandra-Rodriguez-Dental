@@ -3,9 +3,9 @@ import { limpiezaDentalData } from "./limpieza-dental";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Limpieza Dental en Bogotá | Dra. Sandra Liliana Rodriguez",
+  title: "Limpieza Dental en Bogotá: precio y qué incluye | Dra. Rodríguez",
   description:
-    "Limpieza dental profesional (profilaxis y fase higiénica) en Bogotá: remueve placa y sarro, previene caries y enfermedad de las encías. Atención con la Dra. Sandra Liliana Rodríguez.",
+    "Limpieza dental profesional en Bogotá desde $220.000: removemos placa y sarro y prevenimos caries y problemas de encías. Agenda con la Dra. Sandra Rodríguez.",
   keywords:
     "limpieza dental bogotá, profilaxis dental, limpieza dental profunda, quitar sarro, precio limpieza dental, fase higiénica, salud de las encías",
   alternates: {
