@@ -13,12 +13,19 @@ interface DoctoraliaButtonProps {
   componentName?: string;
   /** 'lg' (default) = botón grande; 'sm' = píldora compacta. Igual que WhatsAppButtonCTA. */
   size?: "lg" | "sm";
+  /**
+   * 'solid' (default) = relleno verde (secondary).
+   * 'light' = fondo blanco + texto verde y hover que llena con ese color.
+   * Pensado para heroes con fondo oscuro.
+   */
+  variant?: "solid" | "light";
 }
 
 const DoctoraliaButton: React.FC<DoctoraliaButtonProps> = ({
   text = "Reservar cita online",
   componentName = "unknown",
   size = "lg",
+  variant = "solid",
 }) => {
   const { trackEvent } = useAnalytics();
   const { reportConversion } = useGoogleAdsConversion();
@@ -38,10 +45,15 @@ const DoctoraliaButton: React.FC<DoctoraliaButtonProps> = ({
       ? "px-8 py-4 text-sm"
       : "w-full md:w-[400px] py-5 md:px-12 md:py-4 text-lg md:text-2xl";
 
+  const colorClasses =
+    variant === "light"
+      ? "bg-white text-secondary hover:bg-secondary hover:text-white"
+      : "bg-secondary text-white hover:bg-primaryDark";
+
   const buttonClasses = `
     inline-flex items-center justify-center text-center uppercase rounded-full font-semibold transition tracking-widest
     ${sizeClasses}
-    bg-secondary text-white hover:bg-primaryDark
+    ${colorClasses}
   `;
 
   return (

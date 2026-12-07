@@ -115,7 +115,6 @@ export default function TratamientosHubPage() {
           descripcion="Prostodoncia y rehabilitación oral para restaurar tu sonrisa con precisión y estética."
           imagen="/consultorio.webp"
           imagenAlt="Consultorio de la Dra. Sandra Liliana Rodríguez en Bogotá"
-          isPrimary={true}
         />
       </div>
 
