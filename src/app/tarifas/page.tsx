@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import DoctoraliaButton from "@/components/buttons/DoctoraliaButton";
 import ScrollAnimator from "@/components/ScrollAnimator";
 import SectionTitle from "@/components/SectionTitle";
 import { BRAND, CONTACT, whatsAppUrl } from "@/content";
@@ -168,14 +169,17 @@ export default function TarifasPage() {
               Por $80.000 evaluamos tu caso y te entregamos un plan y presupuesto a tu medida, sin
               compromiso.
             </p>
-            <a
-              href={whatsAppUrl(waMessage)}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-primaryDark text-white font-bold uppercase tracking-widest text-sm px-8 py-4 rounded-full hover:bg-primary transition-colors duration-200"
-            >
-              Escríbenos por WhatsApp
-            </a>
+            <div className="flex flex-col sm:flex-row gap-3 justify-center items-center">
+              <a
+                href={whatsAppUrl(waMessage)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 bg-primaryDark text-white font-bold uppercase tracking-widest text-sm px-8 py-4 rounded-full hover:bg-primary transition-colors duration-200"
+              >
+                Información por WhatsApp
+              </a>
+              <DoctoraliaButton componentName="tarifas_cta" size="sm" />
+            </div>
             <p className="text-gray-500 text-sm mt-6">
               O llámanos al{" "}
               <a href={`tel:${CONTACT.PHONE}`} className="text-primary font-semibold underline">
