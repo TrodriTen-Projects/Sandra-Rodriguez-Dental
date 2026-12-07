@@ -527,6 +527,248 @@ export const blogPosts: BlogPost[] = [
         '¿Quieres agendar tu limpieza dental o resolver una duda sobre el precio? Escríbenos y la Dra. Sandra Rodríguez evaluará tu caso para darte un plan claro y a tu medida.',
     },
   },
+  {
+    id: 'post_006',
+    slug: 'cuanto-cuesta-blanqueamiento-dental-bogota',
+    title: '¿Cuánto cuesta un blanqueamiento dental en Bogotá?',
+    subtitle: 'Precio de referencia, tipos y qué hace variar el costo',
+    excerpt:
+      'Si buscas cuánto cuesta un blanqueamiento dental en Bogotá, aquí tienes un precio de referencia claro, los tipos que existen y por qué el costo cambia de una persona a otra.',
+    date: '2026-12-01',
+    readTime: 5,
+    category: 'Estética',
+    coverImage: '/blanqueamientos.webp',
+    coverImageAlt: 'Blanqueamiento dental profesional — Dra. Sandra Rodríguez, Bogotá',
+    metaTitle: '¿Cuánto cuesta un blanqueamiento dental en Bogotá? Precio y tipos | Sandra Rodríguez',
+    metaDescription:
+      'Cuánto cuesta un blanqueamiento dental en Bogotá: precio de referencia desde $830.000, tipos (en clínica, en casa y combinado) y qué hace variar el costo. Guía de la Dra. Sandra Rodríguez.',
+    focusKeyword: 'cuánto cuesta un blanqueamiento dental en bogotá',
+    content: {
+      intro:
+        'El blanqueamiento es uno de los tratamientos estéticos más buscados, y la primera pregunta casi siempre es la misma: "¿cuánto cuesta?". La respuesta corta es que depende del tipo que elijas y del estado de tus dientes, pero eso no significa que no podamos darte una referencia clara.\n\nEn este artículo te explicamos un precio orientativo del blanqueamiento dental en Bogotá, los tipos que existen y qué factores hacen que el costo varíe.',
+      sections: [
+        {
+          heading: '¿Cuánto cuesta un blanqueamiento dental en Bogotá?',
+          body: 'En nuestra clínica, el blanqueamiento dental tiene un precio de referencia desde $830.000. A esto se suma, en la primera cita, una valoración desde $80.000, en la que la Dra. confirma que el blanqueamiento es seguro y adecuado para ti (que no haya caries activas, encías inflamadas ni sensibilidad severa).\n\nEstos son valores "desde": el precio final se confirma tras la valoración, porque no todos los casos requieren lo mismo.',
+          subsections: [
+            {
+              heading: 'Dónde ver todos los precios',
+              body: 'Puedes revisar los valores de referencia de todos nuestros tratamientos (blanqueamiento, limpieza, coronas, resina y más) en nuestra página de tarifas antes de tu cita.',
+              internalLink: {
+                anchor: 'página de tarifas',
+                url: '/tarifas',
+              },
+            },
+          ],
+        },
+        {
+          heading: '¿Qué tipos de blanqueamiento hay?',
+          body: 'No todos los blanqueamientos son iguales, y el tipo influye en el precio y en los tiempos:',
+          list: [
+            'En clínica: gel de alta concentración activado con luz, resultados visibles en 1-2 sesiones. El más rápido.',
+            'En casa: férulas personalizadas y gel que usas unas horas al día durante 2-4 semanas. Progresivo y cómodo.',
+            'Combinado: una sesión en clínica + mantenimiento en casa. El resultado más intenso y duradero.',
+          ],
+          subsections: [
+            {
+              heading: 'Conoce el tratamiento en detalle',
+              body: 'Si quieres ver cómo es el proceso paso a paso y las contraindicaciones, visita nuestra página de blanqueamiento dental.',
+              internalLink: {
+                anchor: 'página de blanqueamiento dental',
+                url: '/tratamientos-dentales/estetica-dental-blanqueamientos',
+              },
+            },
+          ],
+        },
+        {
+          heading: '¿Por qué varía el precio?',
+          body: 'Dos personas pueden pagar distinto por su blanqueamiento. Lo que más influye:',
+          list: [
+            'El tipo elegido (en clínica, en casa o combinado)',
+            'El tono inicial de tus dientes y el objetivo de aclarado',
+            'El número de sesiones necesarias para llegar al resultado',
+            'Si necesitas una limpieza o algún tratamiento previo para que el blanqueamiento sea seguro',
+          ],
+        },
+        {
+          heading: '¿Cuánto dura el resultado?',
+          body: 'Entre 6 meses y 2 años, según tus hábitos: café, té, vino y tabaco manchan y acortan el efecto. Una buena higiene y evitar esos hábitos los primeros días ayudan a que dure más. El blanqueamiento no es permanente, pero sí se puede mantener con retoques.',
+        },
+        {
+          heading: '¿Es seguro? No busques solo el más barato',
+          body: 'El blanqueamiento es seguro cuando lo realiza y supervisa un profesional sobre una boca previamente evaluada. Los productos de venta libre o los blanqueamientos sin valoración pueden causar sensibilidad, dañar las encías o dar un resultado irregular. El precio debe verse dentro del valor que recibes: evaluación, supervisión y un resultado natural y seguro.',
+        },
+      ],
+      conclusion:
+        'Un blanqueamiento dental profesional en Bogotá tiene un precio de referencia desde $830.000 (más la valoración desde $80.000), y el valor final depende del tipo y de tu caso. Es uno de los tratamientos estéticos más accesibles y con mayor impacto en tu sonrisa, siempre que se haga de forma segura y supervisada.',
+      medicalDisclaimer:
+        'Este artículo tiene fines educativos e informativos y los precios son valores de referencia sujetos a cambios. No reemplaza una valoración clínica; el tratamiento y el costo final se definen tras evaluar tu caso.',
+      callToAction:
+        '¿Quieres una sonrisa más blanca o saber si el blanqueamiento es para ti? Escríbenos y la Dra. Sandra Rodríguez evaluará tu caso para darte un plan claro y a tu medida.',
+    },
+  },
+  {
+    id: 'post_007',
+    slug: 'cuanto-cuesta-diseno-de-sonrisa-bogota',
+    title: '¿Cuánto cuesta un diseño de sonrisa en Bogotá?',
+    subtitle: 'Qué incluye, de qué depende el precio y rango orientativo',
+    excerpt:
+      'El diseño de sonrisa no tiene un precio único porque es un plan a medida. Te explicamos qué incluye, qué hace variar el costo en Bogotá y cómo hacerte una idea antes de tu cita.',
+    date: '2026-12-02',
+    readTime: 6,
+    category: 'Estética',
+    coverImage: '/home.webp',
+    coverImageAlt: 'Diseño de sonrisa — Dra. Sandra Rodríguez, Bogotá',
+    metaTitle: '¿Cuánto cuesta un diseño de sonrisa en Bogotá? Precio y qué incluye | Sandra Rodríguez',
+    metaDescription:
+      'Cuánto cuesta un diseño de sonrisa en Bogotá: por qué no hay un precio único, qué tratamientos incluye y de qué depende el costo. Guía de la Dra. Sandra Rodríguez.',
+    focusKeyword: 'cuánto cuesta un diseño de sonrisa en bogotá',
+    content: {
+      intro:
+        'El diseño de sonrisa es de lo más buscado en estética dental, pero su precio genera dudas: ¿por qué unas clínicas dan una cifra y otras otra muy distinta? La razón es sencilla: no es un tratamiento único, sino un plan a medida que combina varios procedimientos según lo que necesite tu sonrisa.\n\nAquí te explicamos qué incluye, de qué depende el precio en Bogotá y cómo hacerte una idea realista antes de tu cita.',
+      sections: [
+        {
+          heading: '¿Cuánto cuesta un diseño de sonrisa en Bogotá?',
+          body: 'No existe un precio único, y desconfía de quien te dé una cifra sin haberte evaluado. El diseño de sonrisa se arma combinando tratamientos, y cada uno tiene su valor de referencia: blanqueamiento desde $830.000, resina estética desde $220.000 y coronas desde $1.350.000. El plan final (y su precio) se define en la valoración, desde $80.000.\n\nPor eso un diseño sencillo (por ejemplo, blanqueamiento + un par de resinas) cuesta mucho menos que uno que incluye varias coronas o carillas.',
+          subsections: [
+            {
+              heading: 'Dónde ver los precios de cada parte',
+              body: 'Como el diseño combina tratamientos, lo más útil es ver el valor de cada uno en nuestra página de tarifas y hacerte una idea de las partes que podría incluir tu caso.',
+              internalLink: {
+                anchor: 'página de tarifas',
+                url: '/tarifas',
+              },
+            },
+          ],
+        },
+        {
+          heading: '¿Qué incluye un diseño de sonrisa?',
+          body: 'Un diseño de sonrisa busca armonía: forma, color, proporción y alineación de los dientes visibles al sonreír. Según tu caso, puede combinar:',
+          list: [
+            'Blanqueamiento, para unificar y aclarar el tono',
+            'Resinas estéticas, para corregir forma, pequeños espacios o bordes',
+            'Carillas o coronas, cuando se busca un cambio mayor de forma o color',
+            'Ajuste de la mordida y el contorno de la encía, para que todo encaje',
+          ],
+          subsections: [
+            {
+              heading: 'Conoce el tratamiento en detalle',
+              body: 'Puedes ver en qué consiste y ejemplos del proceso en nuestra página de diseño de sonrisa.',
+              internalLink: {
+                anchor: 'página de diseño de sonrisa',
+                url: '/tratamientos-dentales/diseno-de-sonrisa',
+              },
+            },
+          ],
+        },
+        {
+          heading: '¿De qué depende el precio?',
+          body: 'Los factores que más mueven el costo de un diseño de sonrisa son:',
+          list: [
+            'Cuántos dientes se van a tratar',
+            'Qué tratamientos incluye (no es lo mismo resina que coronas o carillas)',
+            'Los materiales elegidos (por ejemplo, cerámica vs. resina)',
+            'Si se necesita algún tratamiento previo para dejar la boca sana',
+          ],
+        },
+        {
+          heading: '¿Por qué empezar siempre por una valoración?',
+          body: 'Porque el diseño de sonrisa es personalizado. En la valoración, la Dra. estudia tu sonrisa, tu mordida y tus expectativas, y te propone un plan por etapas con las opciones y los costos claros desde el inicio. Así inviertes solo en lo que tu caso realmente necesita, y puedes distribuir el tratamiento en el tiempo.',
+        },
+      ],
+      conclusion:
+        'El diseño de sonrisa en Bogotá no tiene un precio único porque es un plan a medida: depende de cuántos dientes se traten y de qué tratamientos incluya (blanqueamiento, resinas, carillas o coronas). Lo más sensato es partir de una valoración, donde recibes un plan y un presupuesto claros, en lugar de guiarte por una cifra suelta.',
+      medicalDisclaimer:
+        'Este artículo tiene fines educativos e informativos y los precios son valores de referencia sujetos a cambios. No reemplaza una valoración clínica; el tratamiento y el costo final se definen tras evaluar tu caso.',
+      callToAction:
+        '¿Sueñas con renovar tu sonrisa? Escríbenos y la Dra. Sandra Rodríguez diseñará contigo un plan a tu medida, con opciones y precios claros desde el inicio.',
+    },
+  },
+  {
+    id: 'post_008',
+    slug: 'cuanto-cuesta-reparar-diente-roto-bogota',
+    title: '¿Cuánto cuesta reparar o reconstruir un diente en Bogotá?',
+    subtitle: 'Resina, reconstrucción, núcleo y corona: el precio según el daño',
+    excerpt:
+      'Reparar un diente roto puede costar desde una resina sencilla hasta una reconstrucción con corona. Te explicamos las opciones según el daño y sus precios de referencia en Bogotá.',
+    date: '2026-12-03',
+    readTime: 5,
+    category: 'Restauración dental',
+    coverImage: '/consultorio.webp',
+    coverImageAlt: 'Reparación y reconstrucción dental — Dra. Sandra Rodríguez, Bogotá',
+    metaTitle: '¿Cuánto cuesta reparar o reconstruir un diente en Bogotá? Precio | Sandra Rodríguez',
+    metaDescription:
+      'Cuánto cuesta reparar un diente roto o reconstruir un diente en Bogotá: desde una resina (desde $220.000) hasta núcleo y corona, según el daño. Guía de la Dra. Sandra Rodríguez.',
+    focusKeyword: 'cuánto cuesta reparar un diente roto',
+    content: {
+      intro:
+        'Se te partió un diente, se cayó un pedazo o una caries grande dejó el diente muy débil, y lo primero que piensas es: "¿cuánto me va a costar arreglarlo?". La respuesta depende sobre todo de cuánto diente quedó sano: no es lo mismo reparar un bordecito con resina que reconstruir un diente muy destruido.\n\nAquí te explicamos las opciones según el daño y sus precios de referencia en Bogotá.',
+      sections: [
+        {
+          heading: '¿Cuánto cuesta reparar un diente roto?',
+          body: 'El rango es amplio porque depende del daño. Como referencia en nuestra clínica:\n\n- Daño pequeño (un borde, una fractura leve, una caries): una resina estética, desde $220.000.\n- Diente muy debilitado: puede necesitar una reconstrucción de la base (muñón) desde $250.000 y, si quedó poca estructura, un poste o núcleo desde $780.000.\n- Daño grande: lo más seguro suele ser una corona (desde $1.350.000), que cubre y protege todo el diente.\n\nTodo parte de una valoración (desde $80.000), donde la Dra. define qué necesita tu diente.',
+          subsections: [
+            {
+              heading: 'Dónde ver todos los precios',
+              body: 'Puedes consultar los valores de referencia de resinas, reconstrucciones, núcleos y coronas en nuestra página de tarifas.',
+              internalLink: {
+                anchor: 'página de tarifas',
+                url: '/tarifas',
+              },
+            },
+          ],
+        },
+        {
+          heading: 'Opción 1: resina (daño pequeño)',
+          body: 'Cuando queda suficiente diente sano, una resina del color del diente repara la forma y la estética en una sola sesión. Es la opción más conservadora y económica, ideal para fracturas pequeñas, bordes astillados o caries.',
+          subsections: [
+            {
+              heading: 'Más sobre este tratamiento',
+              body: 'Puedes ver en qué consiste en nuestra página de resina dental.',
+              internalLink: {
+                anchor: 'página de resina dental',
+                url: '/tratamientos-dentales/resina-dental',
+              },
+            },
+          ],
+        },
+        {
+          heading: 'Opción 2: corona (daño grande)',
+          body: 'Si la fractura es profunda o se perdió gran parte del diente, una resina no aguanta: se necesita una corona que envuelva y proteja todo el diente, a veces sobre un núcleo que refuerza la base. Dura muchos años y evita que el diente siga fracturándose.',
+          subsections: [
+            {
+              heading: 'Conoce las coronas',
+              body: 'Tienes más información en nuestra página de coronas dentales.',
+              internalLink: {
+                anchor: 'página de coronas dentales',
+                url: '/tratamientos-dentales/protesis-dentales-coronas-porcelana',
+              },
+            },
+          ],
+        },
+        {
+          heading: '¿Qué pasa si no lo reparo a tiempo?',
+          body: 'Un diente roto tiende a empeorar: la fractura avanza, puede entrar caries o infectarse, y lo que empezó como una resina sencilla termina necesitando una corona o incluso la pérdida del diente. Repararlo pronto casi siempre es más sencillo y más económico. Si quieres entender mejor qué hacer ante un diente roto o fracturado, tenemos una guía dedicada.',
+          subsections: [
+            {
+              heading: 'Qué hacer ante un diente roto',
+              body: 'Lee nuestra guía sobre el diente roto o fracturado y cómo actuar.',
+              internalLink: {
+                anchor: 'diente roto o fracturado',
+                url: '/problemas-dentales/diente-roto',
+              },
+            },
+          ],
+        },
+      ],
+      conclusion:
+        'Reparar un diente en Bogotá puede costar desde $220.000 (una resina) hasta el valor de un núcleo y una corona, según cuánto diente quedó sano. La clave es actuar pronto: cuanto antes se trate, más sencilla y económica suele ser la solución. Una valoración define exactamente qué necesita tu caso.',
+      medicalDisclaimer:
+        'Este artículo tiene fines educativos e informativos y los precios son valores de referencia sujetos a cambios. No reemplaza una valoración clínica; el tratamiento y el costo final se definen tras evaluar tu caso.',
+      callToAction:
+        '¿Se te rompió un diente? No esperes a que empeore. Escríbenos y la Dra. Sandra Rodríguez evaluará el daño y te dará la mejor opción para repararlo.',
+    },
+  },
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
