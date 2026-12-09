@@ -9,6 +9,7 @@ import type { SubLinkItem } from "../navbar/navbarLinks";
 import { WHATSAPP_DEFAULT_MESSAGE } from "@/content";
 
 const WhatsAppButtonCTA = lazy(() => import("../buttons/WhatsappButtonCTA"));
+const DoctoraliaButton = lazy(() => import("../buttons/DoctoraliaButton"));
 const MapHero = lazy(() => import("../heros/MapHero"));
 
 interface TreatmentMeta {
@@ -114,7 +115,6 @@ export default function TratamientosHubPage() {
           descripcion="Prostodoncia y rehabilitación oral para restaurar tu sonrisa con precisión y estética."
           imagen="/consultorio.webp"
           imagenAlt="Consultorio de la Dra. Sandra Liliana Rodríguez en Bogotá"
-          isPrimary={true}
         />
       </div>
 
@@ -204,12 +204,15 @@ export default function TratamientosHubPage() {
                 tratamiento se adapta mejor a tu situación, sin compromiso.
               </p>
               <Suspense fallback={<div className="h-16" />}>
-                <WhatsAppButtonCTA
-                  componentName="tratamientos_hub_agenda"
-                  isPrimary
-                  text="Agenda tu consulta"
-                  message={WHATSAPP_DEFAULT_MESSAGE}
-                />
+                <div className="flex flex-col md:flex-row gap-4 items-center">
+                  <WhatsAppButtonCTA
+                    componentName="tratamientos_hub_agenda"
+                    isPrimary
+                    text="Información por WhatsApp"
+                    message={WHATSAPP_DEFAULT_MESSAGE}
+                  />
+                  <DoctoraliaButton componentName="tratamientos_hub_agenda" />
+                </div>
               </Suspense>
             </div>
           </div>

@@ -3,8 +3,8 @@ import { coronasPorcelanaData } from "./porcelana";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Coronas Metal Porcelana en Bogotá | Dra. Sandra Liliana Rodriguez",
-  description: "Restauraciones dentales resistentes y estéticas con metal y porcelana. Combina la fuerza del metal con la estética de la porcelana para dientes duraderos y naturales. Atención personalizada en Bogotá.",
+  title: "Coronas Metal-Porcelana en Bogotá: precio y duración | Dra. Rodríguez",
+  description: "Coronas de metal-porcelana en Bogotá desde $1.350.000: resistentes, estéticas y duraderas. Recupera un diente dañado con la Dra. Sandra Rodríguez, prostodoncista.",
   keywords: "coronas metal porcelana, coronas de metal cerámica, restauración dental resistente, coronas dentales, odontología Bogotá, prótesis dental, clínica dental, rehabilitación oral",
   alternates: {
     canonical: "https://www.sandrarodriguezdental.com/tratamientos-dentales/protesis-dentales-coronas-porcelana",

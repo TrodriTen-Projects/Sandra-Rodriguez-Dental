@@ -1,5 +1,6 @@
 import SectionTitle from '../SectionTitle';
 import Image from 'next/image';
+import Link from 'next/link';
 const DoctorHero = () => {
   // Removed unused images array
 
@@ -46,6 +47,13 @@ const DoctorHero = () => {
               <p className="text-gray-700 text-lg leading-relaxed">
                 Nuestra filosofía se basa en la confianza, la ética y la excelencia, garantizando que cada paciente disfrute de un ambiente seguro y acogedor.
               </p>
+              <Link
+                href="/tratamientos-dentales/rehabilitacion-oral"
+                className="inline-flex items-center gap-1 mt-5 text-primary font-semibold hover:text-primaryDark transition-colors duration-200"
+              >
+                Conoce nuestro servicio de rehabilitación oral
+                <span aria-hidden="true">→</span>
+              </Link>
             </div>
           </div>
         </div>

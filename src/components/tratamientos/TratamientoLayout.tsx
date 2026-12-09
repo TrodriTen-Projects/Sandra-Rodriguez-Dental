@@ -9,6 +9,7 @@ import FirstVisitSection from "./FirstVisitSection";
 import FaqHero from "../heros/FaqHero";
 import MapHero from "../heros/MapHero";
 import WhatsAppButtonCTA from "../buttons/WhatsappButtonCTA";
+import DoctoraliaButton from "../buttons/DoctoraliaButton";
 import { whatsAppTreatmentMessage } from "@/content";
 
 interface TratamientoProps {
@@ -180,14 +181,15 @@ export default function TratamientoLayout({
           />
         </div>
 
-        {/* CTA BUTTON */}
-        <div className="hidden-initially transition-all duration-1000 opacity-0 translate-y-10 mt-16 text-center mb-12 md:mb-20">
+        {/* CTA BUTTONS */}
+        <div className="hidden-initially transition-all duration-1000 opacity-0 translate-y-10 mt-16 mb-12 md:mb-20 flex flex-col md:flex-row gap-4 justify-center items-center">
           <WhatsAppButtonCTA
             componentName={`tratamiento_layout_${titulo}`}
             isPrimary
-            text="Agenda consulta"
+            text="Información por WhatsApp"
             message={whatsAppTreatmentMessage(titulo)}
           />
+          <DoctoraliaButton componentName={`tratamiento_${titulo}`} />
         </div>
 
         {/* FAQ SECTION */}

@@ -2,6 +2,7 @@
 import Image from "next/image";
 import React from "react";
 import WhatsappCTA from "@/components/buttons/WhatsappButtonCTA";
+import DoctoraliaButton from "@/components/buttons/DoctoraliaButton";
 import SectionTitle from '../SectionTitle';
 import { whatsAppTreatmentMessage } from "@/content";
 
@@ -12,7 +13,6 @@ interface TratamientoHeroProps {
   imagen: string;
   imagenAlt: string;
   ubicacion?: string;
-  isPrimary?: boolean;
 }
 
 export default function TratamientoHero({
@@ -22,7 +22,6 @@ export default function TratamientoHero({
   imagen,
   imagenAlt,
   ubicacion = "Bogotá, Colombia",
-  isPrimary = false,
 }: TratamientoHeroProps) {
   return (
     <section className="relative w-full h-[100vh] md:h-[80vh]">
@@ -46,7 +45,19 @@ export default function TratamientoHero({
           <p className="text-xl text-white mb-8">{descripcion}</p>
 
           <div className="flex flex-wrap gap-4">
-            <WhatsappCTA componentName={`tratamiento_hero_${titulo}`} text="¡Contáctanos!" phoneNumber="+573212786958" isPrimary={isPrimary} message={whatsAppTreatmentMessage(titulo)} />
+            <WhatsappCTA
+              componentName={`tratamiento_hero_${titulo}`}
+              text="Información por WhatsApp"
+              phoneNumber="+573212786958"
+              variant="light"
+              size="sm"
+              message={whatsAppTreatmentMessage(titulo)}
+            />
+            <DoctoraliaButton
+              componentName={`tratamiento_hero_${titulo}`}
+              variant="light"
+              size="sm"
+            />
           </div>
         </div>
       </div>

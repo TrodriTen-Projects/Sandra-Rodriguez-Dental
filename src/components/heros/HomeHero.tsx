@@ -3,6 +3,7 @@ import Image from "next/image";
 import React from "react";
 import { HOME_HERO, WHATSAPP_DEFAULT_MESSAGE } from "@/content";
 import WhatsAppButtonCTA from "../buttons/WhatsappButtonCTA";
+import DoctoraliaButton from "../buttons/DoctoraliaButton";
 import SectionTitle from '../SectionTitle';
 
 const HomeHero = () => {
@@ -27,12 +28,13 @@ const HomeHero = () => {
           <p className="text-xl text-white mb-8">{HOME_HERO.subtitle}</p>
           <div className="flex flex-wrap gap-4">
             <WhatsAppButtonCTA
-              text={HOME_HERO.CTA}
+              text="Información por WhatsApp"
               phoneNumber="+573212786958"
               isPrimary={true}
               componentName="home_hero"
               message={WHATSAPP_DEFAULT_MESSAGE}
             />
+            <DoctoraliaButton componentName="home_hero" />
           </div>
         </div>
       </div>

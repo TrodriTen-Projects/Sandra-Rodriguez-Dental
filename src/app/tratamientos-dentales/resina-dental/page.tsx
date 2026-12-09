@@ -3,9 +3,9 @@ import { resinaDentalData } from "./resina-dental";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Resina Dental en Bogotá | Dra. Sandra Liliana Rodriguez",
+  title: "Resina y Restauración Dental en Bogotá: precio | Dra. Rodríguez",
   description:
-    "Resina dental (obturación estética) en Bogotá: repara caries, fracturas y pequeños defectos con un material del color del diente, en una sola sesión. Con la Dra. Sandra Liliana Rodríguez.",
+    "Resina dental (restauración estética) en Bogotá desde $220.000: repara caries, fracturas y pequeños defectos en una sesión, del color del diente. Con la Dra. Sandra Rodríguez.",
   keywords:
     "resina dental bogotá, obturación estética, calza dental, arreglar diente con caries, resina dientes frontales, precio resina dental",
   alternates: {

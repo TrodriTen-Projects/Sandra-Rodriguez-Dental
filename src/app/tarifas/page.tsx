@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
+import Link from "next/link";
+import DoctoraliaButton from "@/components/buttons/DoctoraliaButton";
 import ScrollAnimator from "@/components/ScrollAnimator";
 import SectionTitle from "@/components/SectionTitle";
 import { BRAND, CONTACT, whatsAppUrl } from "@/content";
 
 export const metadata: Metadata = {
-  title: "Tarifas y precios de tratamientos dentales en Bogotá | Dra. Sandra Rodriguez",
+  title: "Precios de tratamientos dentales en Bogotá 2026 | Dra. Sandra Rodríguez",
   description:
-    "Precios de referencia de tratamientos dentales en Bogotá: limpieza, blanqueamiento, coronas, prótesis, resina, incrustaciones y más. Valoración desde $80.000 con la Dra. Sandra Liliana Rodríguez.",
+    "Lista de precios en Bogotá: limpieza desde $220.000, blanqueamiento desde $830.000, coronas desde $1.350.000 y más. Valoración desde $80.000 con la Dra. Sandra Rodríguez.",
   keywords:
     "tarifas dentales bogotá, precios odontología bogotá, cuánto cuesta corona dental, precio blanqueamiento dental, precio prótesis dental, precio limpieza dental bogotá, valoración odontológica",
   alternates: {
@@ -146,6 +148,15 @@ export default function TarifasPage() {
             caso. El presupuesto exacto se entrega tras la <strong>valoración</strong> ($80.000), donde
             la Dra. evalúa tu situación y define el plan de tratamiento.
           </p>
+          <p className="hidden-initially mt-4 text-sm text-gray-500 leading-relaxed">
+            ¿Quieres entender mejor un precio? Lee nuestra guía:{" "}
+            <Link
+              href="/blog/cuanto-cuesta-limpieza-dental-bogota"
+              className="text-primary font-semibold underline"
+            >
+              ¿cuánto cuesta una limpieza dental en Bogotá?
+            </Link>
+          </p>
         </section>
 
         {/* ── CTA ── */}
@@ -158,14 +169,17 @@ export default function TarifasPage() {
               Por $80.000 evaluamos tu caso y te entregamos un plan y presupuesto a tu medida, sin
               compromiso.
             </p>
-            <a
-              href={whatsAppUrl(waMessage)}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-primaryDark text-white font-bold uppercase tracking-widest text-sm px-8 py-4 rounded-full hover:bg-primary transition-colors duration-200"
-            >
-              Escríbenos por WhatsApp
-            </a>
+            <div className="flex flex-col sm:flex-row gap-3 justify-center items-center">
+              <a
+                href={whatsAppUrl(waMessage)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 bg-primaryDark text-white font-bold uppercase tracking-widest text-sm px-8 py-4 rounded-full hover:bg-primary transition-colors duration-200"
+              >
+                Información por WhatsApp
+              </a>
+              <DoctoraliaButton componentName="tarifas_cta" size="sm" />
+            </div>
             <p className="text-gray-500 text-sm mt-6">
               O llámanos al{" "}
               <a href={`tel:${CONTACT.PHONE}`} className="text-primary font-semibold underline">

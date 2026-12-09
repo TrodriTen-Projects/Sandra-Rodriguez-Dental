@@ -11,6 +11,12 @@ interface WhatsAppButtonProps {
   message?: string;
   /** 'lg' (default) = big hero button; 'sm' = compact pill, igual que en /cases y /tarifas. */
   size?: "lg" | "sm";
+  /**
+   * 'solid' (default) = relleno según isPrimary.
+   * 'light' = fondo blanco + texto en el color de la acción (teal) y hover que
+   * llena con ese color. Pensado para heroes con fondo oscuro.
+   */
+  variant?: "solid" | "light";
 }
 
 const WhatsAppButtonCTA: React.FC<WhatsAppButtonProps> = ({
@@ -20,6 +26,7 @@ const WhatsAppButtonCTA: React.FC<WhatsAppButtonProps> = ({
   componentName = "unknown",
   message,
   size = "lg",
+  variant = "solid",
 }) => {
   const { trackEvent } = useAnalytics();
   const { reportConversion } = useGoogleAdsConversion();
@@ -47,12 +54,17 @@ const WhatsAppButtonCTA: React.FC<WhatsAppButtonProps> = ({
       ? "px-8 py-4 text-sm"
       : "w-full md:w-[400px] py-5 md:px-12 md:py-4 text-lg md:text-2xl";
 
+  const colorClasses =
+    variant === "light"
+      ? "bg-white text-primary hover:bg-primary hover:text-white"
+      : isPrimary
+        ? "bg-primary text-white hover:bg-primaryDark"
+        : "bg-white text-black hover:bg-gray-200";
+
   const buttonClasses = `
     uppercase rounded-full font-semibold transition tracking-widest
     ${sizeClasses}
-    ${isPrimary
-      ? "bg-primary text-white hover:bg-primaryDark"
-      : "bg-white text-black hover:bg-gray-200"}
+    ${colorClasses}
   `;
 
   return (

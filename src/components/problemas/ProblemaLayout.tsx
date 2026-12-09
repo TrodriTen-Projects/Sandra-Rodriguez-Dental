@@ -5,6 +5,7 @@ import Link from "next/link";
 import SectionTitle from "@/components/SectionTitle";
 import FaqHero from "@/components/heros/FaqHero";
 import WhatsAppButtonCTA from "@/components/buttons/WhatsappButtonCTA";
+import DoctoraliaButton from "@/components/buttons/DoctoraliaButton";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 
 export interface Solucion {
@@ -63,13 +64,16 @@ export default function ProblemaLayout({
             <p className="text-sm text-white/90 mb-2">{eyebrow}</p>
             <h1 className="text-white text-4xl md:text-5xl font-bold leading-tight mb-4">{titulo}</h1>
             <p className="text-xl text-white/90 mb-8 max-w-xl leading-relaxed">{subtitulo}</p>
-            <WhatsAppButtonCTA
-              componentName={`problema_${slug}_hero`}
-              isPrimary
-              size="sm"
-              text="Agenda tu valoración"
-              message={waMessage}
-            />
+            <div className="flex flex-col sm:flex-row gap-3">
+              <WhatsAppButtonCTA
+                componentName={`problema_${slug}_hero`}
+                isPrimary
+                size="sm"
+                text="Información por WhatsApp"
+                message={waMessage}
+              />
+              <DoctoraliaButton componentName={`problema_${slug}_hero`} size="sm" />
+            </div>
           </div>
         </div>
       </section>
@@ -156,14 +160,15 @@ export default function ProblemaLayout({
           <p className="text-gray-600 text-base md:text-lg leading-relaxed mb-8 max-w-2xl mx-auto">
             {ctaTexto}
           </p>
-          <div className="flex justify-center">
+          <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <WhatsAppButtonCTA
               componentName={`problema_${slug}_cta`}
               isPrimary
               size="sm"
-              text="Escríbenos por WhatsApp"
+              text="Información por WhatsApp"
               message={waMessage}
             />
+            <DoctoraliaButton componentName={`problema_${slug}_cta`} size="sm" />
           </div>
         </div>
       </section>
