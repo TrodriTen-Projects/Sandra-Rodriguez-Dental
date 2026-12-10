@@ -50,13 +50,11 @@ export default function TratamientoHero({
               text="Información por WhatsApp"
               phoneNumber="+573212786958"
               variant="light"
-              size="sm"
               message={whatsAppTreatmentMessage(titulo)}
             />
             <DoctoraliaButton
               componentName={`tratamiento_hero_${titulo}`}
               variant="light"
-              size="sm"
             />
           </div>
         </div>
