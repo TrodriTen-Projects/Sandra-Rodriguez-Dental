@@ -10,18 +10,18 @@ import ScrollAnimator from "@/components/ScrollAnimator";
 import { faqData } from "@/content";
 
 export const metadata: Metadata = {
-  title: "Rehabilitación Oral y Prótesis Dental en Bogotá | Dra. Sandra Rodríguez",
+  title: "Rehabilitación Oral en Bogotá | Prostodoncista con +20 años",
   description:
-    "Rehabilitación oral, coronas, prótesis, implantes y diseño de sonrisa en Bogotá con la Dra. Sandra Rodríguez, prostodoncista con +20 años de experiencia. Agenda tu valoración.",
+    "Rehabilitación oral en Bogotá con la Dra. Sandra Rodríguez, prostodoncista con +20 años: coronas, prótesis, implantes y diseño de sonrisa. Agenda tu valoración.",
   keywords:
     "rehabilitación dental, odontología estética, Sandra Rodriguez, cuidado dental, blanqueamiento dental, implantes dentales, odontología preventiva, salud bucal, prostodoncia, rehabilitación oral",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Rehabilitación Oral y Prótesis Dental en Bogotá | Dra. Sandra Rodríguez",
+    title: "Rehabilitación Oral en Bogotá | Prostodoncista con +20 años",
     description:
-      "Rehabilitación oral, coronas, prótesis, implantes y diseño de sonrisa en Bogotá con la Dra. Sandra Rodríguez, prostodoncista con +20 años de experiencia. Agenda tu valoración.",
+      "Rehabilitación oral en Bogotá con la Dra. Sandra Rodríguez, prostodoncista con +20 años: coronas, prótesis, implantes y diseño de sonrisa. Agenda tu valoración.",
     url: "https://www.sandrarodriguezdental.com",
     siteName: "Sandra Liliana Rodriguez Dental",
     locale: "es_CO",
