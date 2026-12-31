@@ -1,6 +1,8 @@
 'use client'
 import { useState } from 'react';
 import SectionTitle from '../SectionTitle';
+import JsonLd from '../schema/JsonLd';
+import { faqPageSchema } from '../schema/schemas';
 
 type FaqItem = {
   question: string;
@@ -20,7 +22,9 @@ const FaqHero = ({ title = "Todavía tienes preguntas?", faqs }: FaqHeroProps) =
   };
 
   return (
-    <div className="container mx-auto py-10">
+    <>
+      <JsonLd data={faqPageSchema(faqs)} />
+      <div className="container mx-auto py-10">
       {/* Mobile view: vertical layout (default) */}
       {/* Desktop view: horizontal 2-column layout */}
       <div className="md:flex md:gap-12 md:items-start">
@@ -61,7 +65,8 @@ const FaqHero = ({ title = "Todavía tienes preguntas?", faqs }: FaqHeroProps) =
           ))}
         </div>
       </div>
-    </div>
+      </div>
+    </>
   );
 };
 

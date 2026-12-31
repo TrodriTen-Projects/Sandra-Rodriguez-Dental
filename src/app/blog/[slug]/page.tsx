@@ -4,6 +4,8 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { getPostBySlug, getAllPosts, BlogSection, BlogSubsection, CONTACT, BRAND } from '@/content';
 import ScrollAnimator from '@/components/ScrollAnimator';
+import JsonLd from '@/components/schema/JsonLd';
+import { blogPostingSchema } from '@/components/schema/schemas';
 
 function formatDate(dateStr: string): string {
   return new Date(dateStr).toLocaleDateString('es-CO', {
@@ -162,6 +164,7 @@ export default async function BlogPostPage({ params }: PageProps) {
   return (
     <ScrollAnimator threshold={0.08} rootMargin="60px">
       <main>
+      <JsonLd data={blogPostingSchema(post)} />
       {/* ── Hero — same pattern as TratamientoHero ── */}
       <section className="relative w-full h-[100vh] md:h-[80vh]">
         <div className="absolute inset-0 z-0">
